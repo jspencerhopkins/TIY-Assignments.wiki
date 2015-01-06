@@ -16,3 +16,9 @@ Git:
 
 Still feel confident in my basic knowledge of Ruby.
 Very hazy on the steps of git and it's terminology.
+
+***
+01.06.15 -- 4:43pm
+
+Still feel good about all Ruby data structures, functions, syntax, etc that we have covered.
+Have a much better grasp of what git is and how to use it.
