@@ -18,4 +18,7 @@ Thoughts on Day 1 Assignment (01 -- I Love My Gramma(r))
 ***
 
 Thoughts on Day 2 Assignment (02 -- High Functioning -- J. Spencer Hopkins)
-* 
+* Much more clear on this assignment than I was yesterday
+* Although, I still have plenty to clean up and finish from yesterday's work, I know the path I need to take to complete it.
+* I still feel the deliverables are not completely aligned with the tasks.  In other words, there are items in the deliverables, that are not covered in the tasks.  Not a major issue, but it is helpful to have everything that we are expected to be delivered in the task - so that when we are finished checking things off, we know for sure that we are finished are assignment.
+* I think it will take me all of lab and another 3-4 hours tonight to completely wrap up both yesterday and today's assignments.
