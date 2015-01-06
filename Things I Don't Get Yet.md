@@ -10,3 +10,5 @@ I do not feel confident about my grasp and ability to use git...yet
 Still struggling to get a good handle on git
 
 ***
+
+01.06.15 4:45pm
