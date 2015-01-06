@@ -8,3 +8,9 @@ Thoughts on Pre-Work (00-It-Begins)
 * I had messed around a little with command-line prompts previously, but nothing too serious.  I would say that would be the only area that I would consider a review.
 
 ***
+
+Thoughts on Day 1 Assignment (01 -- I Love My Gramma(r))
+* I felt a little lost with the assignments.  The tasks appeared to in a confusing order which made it difficult to determine where to start and where to go next.
+* I had to spend a good bit of time just figuring out which task I was supposed to be working on and when.
+* The lecture certainly helped in working on the wikis, day_1.rb, and the reviewing the data types we covered.  That being said, I felt unprepared in dealing with git from the terminal.
+* I spent about 5-6 hours total on the assignment.  I wasn't able to complete all of it and therefore should have dedicated more time to it.  I had no clue how long the assignment would take when initially reviewing it.
