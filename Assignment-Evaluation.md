@@ -26,3 +26,12 @@ Thoughts on Day 2 Assignment (02 -- High Functioning)
 01.07.15 -- 08:35am
 * Enjoyed the English number to integer exercise.  
 * Got code to work - not as elegant/robust as I would like.
+
+***
+
+Thoughts on Day 3 Assignment (03--Method-to-the-Madness)
+
+01.07.15 -- 09:51pm
+* Clear, succinct and concise
+* Posted a little late, but we were given clear verbal instructions with enough time to complete in a timely manner
+* Will probably take me a total of 3 hours to complete.
