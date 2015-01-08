@@ -22,3 +22,9 @@ Very hazy on the steps of git and it's terminology.
 
 Still feel good about all Ruby data structures, functions, syntax, etc that we have covered.
 Have a much better grasp of what git is and how to use it.
+
+***
+01.07.15 -- 9:51pm
+
+Recursion is a mind blowing concept!
+
