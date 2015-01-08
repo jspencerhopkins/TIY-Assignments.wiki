@@ -11,7 +11,9 @@ Still struggling to get a good handle on git
 
 ***
 
-01.06.15 4:45pm
+01.07.15 9:51pm
 
-Have a pretty good grasp of everything we have covered in lecture and lab.
-Getting everything accomplished and on time has been the biggest challenge so far!
+Feeling pretty good about everything we have covered.
+However, I know there is a lot about git that I could and still should learn.
+But I know enough now to be dangerous!
+
