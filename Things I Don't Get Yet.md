@@ -11,9 +11,13 @@ Still struggling to get a good handle on git
 
 ***
 
+Some how managed to delete some prior 'Things I Don't Get Yet' from this wiki :-/
+Oh, well - I'm pretty sure I know them now!
+
+***
+
 01.07.15 9:51pm
 
 Feeling pretty good about everything we have covered.
 However, I know there is a lot about git that I could and still should learn.
 But I know enough now to be dangerous!
-
