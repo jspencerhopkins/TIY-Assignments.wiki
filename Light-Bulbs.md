@@ -28,3 +28,9 @@ Have a much better grasp of what git is and how to use it.
 
 Recursion is a mind blowing concept!
 
+***
+01.08.15 -- 8:24pm
+
+Git work flow.
+Having Brian use git (add, commit, push...add, commit, push) throughout the day was very helpful in solidifying of how we should be using git and setting up/submitting daily assignments
+
