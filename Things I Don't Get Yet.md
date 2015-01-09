@@ -21,3 +21,9 @@ Oh, well - I'm pretty sure I know them now!
 Feeling pretty good about everything we have covered.
 However, I know there is a lot about git that I could and still should learn.
 But I know enough now to be dangerous!
+
+***
+
+01.08.15 8:30pm
+
+Tic-tack-toe setup.  Wasn't able to wrap my head around what we covered today when setting up tic-tack-toe.
