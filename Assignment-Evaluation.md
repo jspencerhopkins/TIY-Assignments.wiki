@@ -35,3 +35,13 @@ Thoughts on Day 3 Assignment (03--Method-to-the-Madness)
 * Clear, succinct and concise
 * Posted a little late, but we were given clear verbal instructions with enough time to complete in a timely manner
 * Will probably take me a total of 3 hours to complete.
+
+*** 
+
+Thoughts on Day 3 Assignment (03.5--Blackjack-in-Words)
+
+01.08.15 -- 8:07pm
+* Assignment for today is to write out in English: How to play Blackjack.
+* Focusing on nouns and verbs of the instruction
+* I think this should be a very helpful first step in building the game in Ruby.
+* Assignment should take me about 1-2 hours
