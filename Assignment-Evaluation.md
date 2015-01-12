@@ -45,3 +45,13 @@ Thoughts on Day 3 Assignment (03.5--Blackjack-in-Words)
 * Focusing on nouns and verbs of the instruction
 * I think this should be a very helpful first step in building the game in Ruby.
 * Assignment should take me about 1-2 hours
+
+*** 
+
+Thoughts on Assignment #5 (05--This-Is-Only-A-Test)
+
+01.12.15 -- 3:26pm
+
+Although assignment is quite a bit of work, I understand how to accomplish all tasks & deliverables.
+This assignment should help solidify and ingrain the material in my Ruby soul.
+I anticipate it will take 4-5 hours to complete. Potentially more....
