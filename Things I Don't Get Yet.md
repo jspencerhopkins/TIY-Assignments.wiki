@@ -27,3 +27,9 @@ But I know enough now to be dangerous!
 01.08.15 8:30pm
 
 Tic-tack-toe setup.  Wasn't able to wrap my head around what we covered today when setting up tic-tack-toe.
+
+***
+
+01.12.15 8:30pm
+
+Feeling comfortable with topics covered thus far.
