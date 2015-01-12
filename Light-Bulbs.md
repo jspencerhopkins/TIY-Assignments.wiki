@@ -34,3 +34,11 @@ Recursion is a mind blowing concept!
 Git work flow.
 Having Brian use git (add, commit, push...add, commit, push) throughout the day was very helpful in solidifying of how we should be using git and setting up/submitting daily assignments
 
+***
+01.12.15 -- 3:30pm
+
+Creating classes, defining methods
+Using instance variables and how they all interact and come together
+Much better understanding of taking a problem - using English to fully understand the problem using nouns, verbs 
+
+
