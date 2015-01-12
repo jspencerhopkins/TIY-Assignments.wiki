@@ -32,4 +32,5 @@ Tic-tack-toe setup.  Wasn't able to wrap my head around what we covered today wh
 
 01.12.15 8:30pm
 
-Feeling comfortable with topics covered thus far.
+I DON'T UNDERSTAND WOLVES.
+I WANT TO BE IN THE WOLFPACK.
