@@ -34,3 +34,9 @@ Tic-tack-toe setup.  Wasn't able to wrap my head around what we covered today wh
 
 I DON'T UNDERSTAND WOLVES.
 I WANT TO BE IN THE WOLFPACK.
+
+***
+
+01.14.15 8:32pm
+
+Complete understanding of the workflow in git.  But it's coming along.  Trial and error.  Making mistakes.  Should help in solidifying in my brain.
