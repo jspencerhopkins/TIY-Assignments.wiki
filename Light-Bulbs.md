@@ -41,4 +41,11 @@ Creating classes, defining methods
 Using instance variables and how they all interact and come together
 Much better understanding of taking a problem - using English to fully understand the problem using nouns, verbs 
 
+***
+01.14.15 -- 8:30pm
+
+Firmer ground with git & branches
+Still feel good about classes and methods
+Will feel better once we get through investment club /wolfpack /blackjack
+
 
