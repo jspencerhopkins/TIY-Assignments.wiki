@@ -55,3 +55,12 @@ Thoughts on Assignment #5 (05--This-Is-Only-A-Test)
 Although assignment is quite a bit of work, I understand how to accomplish all tasks & deliverables.
 This assignment should help solidify and ingrain the material in my Ruby soul.
 I anticipate it will take 4-5 hours to complete. Potentially more....
+
+*** 
+
+Thoughts on Assignment #5 (07 -- Methodtation)
+
+01.14.15 -- 8:28pm
+
+Welp, cleaning up github/repository was a major endeavor and took the better part of 3 hours to complete.  Good news is that my understanding and knowledge of git/github is growing stronger.  
+Rest of the assignment appears straightforward and doable - just don't know if I will have enough time to complete it all
