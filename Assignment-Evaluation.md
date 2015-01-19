@@ -1,4 +1,4 @@
-Thoughts on Assignment: 08 ** Pokerb
+Thoughts on Assignment: 08 -- Pokerb
 
 01.19.15 -- 2:43pm
 
