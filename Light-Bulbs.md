@@ -1,5 +1,8 @@
+01.20.15 -- 3:25pm
 
+Even though we only briefly touched on class inheritance, I grasp the concept.
 
+***
 01.19.15 -- 2:51pm
 
 Feel good about progress on Pokerb weekend assignment.
