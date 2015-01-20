@@ -1,3 +1,15 @@
+Thoughts on Assignment: 09 -- Feeling Super, Thanks for Asking
+
+01.20.15 -- 3:23pm
+
+Straightforward assignment.  Hope to get as much done as possible.  Wife is taking me to the movies, so will be a little pressed for time....
+
+Class inheritance - super/sub classes
+Koans
+HTML
+
+*** 
+
 Thoughts on Assignment: 08 -- Pokerb
 
 01.19.15 -- 2:43pm
