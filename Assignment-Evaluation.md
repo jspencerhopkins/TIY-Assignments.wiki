@@ -1,3 +1,11 @@
+Thoughts on Assignment: 10 -- MoERb
+
+01.21.15 -- 9:01pm
+
+It's nice to begin applying Ruby to web development
+
+*** 
+
 Thoughts on Assignment: 09 -- Feeling Super, Thanks for Asking
 
 01.20.15 -- 3:23pm
