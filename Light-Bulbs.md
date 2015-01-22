@@ -1,3 +1,8 @@
+01.21.15 -- 9:02pm
+
+No real light bulb moments, still staying on top of concepts
+
+***
 01.20.15 -- 3:25pm
 
 Even though we only briefly touched on class inheritance, I grasp the concept.
