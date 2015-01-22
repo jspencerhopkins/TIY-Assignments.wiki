@@ -1,3 +1,11 @@
+01.21.15 9:03pm
+
+Bridging the gap and blank slates.
+I'm comfortable with all of the material we have covered, but if I haven't seen an example specific to a problem we are presented with - I have a very difficult time bridging that gap.
+But optimistic that will come with practice, practice and more practice.
+
+***
+
 01.20.15 3:27pm
 
 Maybe the usefulness of class inheritance....? 
