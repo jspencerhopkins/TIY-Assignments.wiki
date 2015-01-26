@@ -1,3 +1,9 @@
+01.25.15 3:04pm
+
+good grasp of the basics of all topics we have discussed
+
+***
+
 01.21.15 9:03pm
 
 Bridging the gap and blank slates.
