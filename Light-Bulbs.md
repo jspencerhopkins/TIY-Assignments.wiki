@@ -1,3 +1,8 @@
+01.25.15 -- 3:04pm
+
+Dominating SQL
+
+***
 01.21.15 -- 9:02pm
 
 No real light bulb moments, still staying on top of concepts
