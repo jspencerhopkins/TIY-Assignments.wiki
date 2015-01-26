@@ -1,3 +1,12 @@
+Thoughts on Assignment: 12 -- Are You Ready For Some SQL?
+
+01.26.15 -- 3:02pm
+
+SQL is taking back about a decade when I worked with it at Wachovia.
+Very familiar with the syntax and how to utilize.
+
+***
+
 Thoughts on Assignment: 10 -- MoERb
 
 01.21.15 -- 9:01pm
