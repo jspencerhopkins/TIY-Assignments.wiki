@@ -1,3 +1,13 @@
+Thoughts on Assignment: 13 -- ActiveRecord
+
+01.27.15 -- 10:42pm
+
+Enjoying the material.
+Should have taken better notes in class.
+Struggling a little with ActiveRecord -- need to read up on it
+
+***
+
 Thoughts on Assignment: 12 -- Are You Ready For Some SQL?
 
 01.26.15 -- 3:02pm
